@@ -40,7 +40,7 @@ useEffect(() =>{
 
        <img src={cloudIcon} alt=""  className='weather-icon'/>
        <p className='temperature'>100°c</p>
-       <p className='location'>London</p>
+       <p className='location'>new york</p>
 
        <div className="weather-data">
         <div className="col">
